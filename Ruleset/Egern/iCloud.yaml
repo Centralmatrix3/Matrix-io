@@ -1,8 +1,6 @@
 # 规则名称: iCloud
-# 规则统计: 52
+# 规则统计: 53
 
-domain_set:
-  - www-cdn.icloud.com.akadns.net
 domain_suffix_set:
   - apple-icloud.cn
   - appleicloud.cn
@@ -14,7 +12,9 @@ domain_suffix_set:
   - icloud-sandbox.com
   - icloud.ch
   - icloud.com
+  - icloud.com.akadns.net
   - icloud.com.cn
+  - icloud.com.edgekey.net
   - icloud.de
   - icloud.ee
   - icloud.fi

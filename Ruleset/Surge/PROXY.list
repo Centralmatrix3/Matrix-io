@@ -1,5 +1,5 @@
 # 规则名称: PROXY
-# 规则统计: 27294
+# 规则统计: 27291
 
 DOMAIN,1password.drift.click
 DOMAIN,3dns-1.adobe.com
@@ -50,7 +50,6 @@ DOMAIN,api.viu.now.com
 DOMAIN,apkmirror.disqus.com
 DOMAIN,apl-hamivideo.cdn.hinet.net
 DOMAIN,apple-tv-plus-press.apple.com
-DOMAIN,apple.com.akadns.net
 DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net
 DOMAIN,appleworldwidedeveloper.sc.omtrdc.net
 DOMAIN,appsgenaiserver-pa.clients.google.com
@@ -102,7 +101,6 @@ DOMAIN,clients1.google.com
 DOMAIN,cloudaicompanion.googleapis.com
 DOMAIN,cloudcode-pa.googleapis.com
 DOMAIN,cloudsync-prod.s3.amazonaws.com
-DOMAIN,configuration-lb.ls-apple.com.akadns.net
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,copilot-telemetry-service.githubusercontent.com
 DOMAIN,copilot-telemetry.githubusercontent.com
@@ -415,7 +413,6 @@ DOMAIN,psg-int-eastus.cloudapp.net
 DOMAIN,pubg1.battleye.com
 DOMAIN,public-us-pingsx.api.clonoth.com
 DOMAIN,publicca.googleapis.com
-DOMAIN,push-apple.com.akadns.net
 DOMAIN,pvr-hamivideo.cdn.hinet.net
 DOMAIN,q676790b.pmhcjk.com
 DOMAIN,qualcomm.sc.omtrdc.net
@@ -768,7 +765,6 @@ DOMAIN,wwis-dubc1-vip96.adobe.com
 DOMAIN,wwis-dubc1-vip97.adobe.com
 DOMAIN,wwis-dubc1-vip98.adobe.com
 DOMAIN,wwis-dubc1-vip99.adobe.com
-DOMAIN,www-cdn.icloud.com.akadns.net
 DOMAIN,www.microsoft.com
 DOMAIN,www.quora.com.cdn.cloudflare.net
 DOMAIN,xtls.github.io
@@ -2123,6 +2119,7 @@ DOMAIN-SUFFIX,alibabacloud.com.hk
 DOMAIN-SUFFIX,alibabacloud.com.my
 DOMAIN-SUFFIX,alibabacloud.com.sg
 DOMAIN-SUFFIX,alibabacloud.com.tw
+DOMAIN-SUFFIX,alibabacloudsso.com
 DOMAIN-SUFFIX,alicloud.com
 DOMAIN-SUFFIX,alienware.ae
 DOMAIN-SUFFIX,alienware.at

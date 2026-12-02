@@ -1,5 +1,5 @@
 # 规则名称: PROXY
-# 规则统计: 27294
+# 规则统计: 27291
 
 HOST,1password.drift.click,PROXY
 HOST,3dns-1.adobe.com,PROXY
@@ -50,7 +50,6 @@ HOST,api.viu.now.com,PROXY
 HOST,apkmirror.disqus.com,PROXY
 HOST,apl-hamivideo.cdn.hinet.net,PROXY
 HOST,apple-tv-plus-press.apple.com,PROXY
-HOST,apple.com.akadns.net,PROXY
 HOST,appleworldwidedeveloper.hb-api.omtrdc.net,PROXY
 HOST,appleworldwidedeveloper.sc.omtrdc.net,PROXY
 HOST,appsgenaiserver-pa.clients.google.com,PROXY
@@ -102,7 +101,6 @@ HOST,clients1.google.com,PROXY
 HOST,cloudaicompanion.googleapis.com,PROXY
 HOST,cloudcode-pa.googleapis.com,PROXY
 HOST,cloudsync-prod.s3.amazonaws.com,PROXY
-HOST,configuration-lb.ls-apple.com.akadns.net,PROXY
 HOST,copilot-proxy.githubusercontent.com,PROXY
 HOST,copilot-telemetry-service.githubusercontent.com,PROXY
 HOST,copilot-telemetry.githubusercontent.com,PROXY
@@ -415,7 +413,6 @@ HOST,psg-int-eastus.cloudapp.net,PROXY
 HOST,pubg1.battleye.com,PROXY
 HOST,public-us-pingsx.api.clonoth.com,PROXY
 HOST,publicca.googleapis.com,PROXY
-HOST,push-apple.com.akadns.net,PROXY
 HOST,pvr-hamivideo.cdn.hinet.net,PROXY
 HOST,q676790b.pmhcjk.com,PROXY
 HOST,qualcomm.sc.omtrdc.net,PROXY
@@ -768,7 +765,6 @@ HOST,wwis-dubc1-vip96.adobe.com,PROXY
 HOST,wwis-dubc1-vip97.adobe.com,PROXY
 HOST,wwis-dubc1-vip98.adobe.com,PROXY
 HOST,wwis-dubc1-vip99.adobe.com,PROXY
-HOST,www-cdn.icloud.com.akadns.net,PROXY
 HOST,www.microsoft.com,PROXY
 HOST,www.quora.com.cdn.cloudflare.net,PROXY
 HOST,xtls.github.io,PROXY
@@ -2123,6 +2119,7 @@ HOST-SUFFIX,alibabacloud.com.hk,PROXY
 HOST-SUFFIX,alibabacloud.com.my,PROXY
 HOST-SUFFIX,alibabacloud.com.sg,PROXY
 HOST-SUFFIX,alibabacloud.com.tw,PROXY
+HOST-SUFFIX,alibabacloudsso.com,PROXY
 HOST-SUFFIX,alicloud.com,PROXY
 HOST-SUFFIX,alienware.ae,PROXY
 HOST-SUFFIX,alienware.at,PROXY

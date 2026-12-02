@@ -2,9 +2,6 @@
   "version": 3,
   "rules": [
     {
-      "domain": [
-        "www-cdn.icloud.com.akadns.net"
-      ],
       "domain_suffix": [
         "apple-icloud.cn",
         "appleicloud.cn",
@@ -16,7 +13,9 @@
         "icloud-sandbox.com",
         "icloud.ch",
         "icloud.com",
+        "icloud.com.akadns.net",
         "icloud.com.cn",
+        "icloud.com.edgekey.net",
         "icloud.de",
         "icloud.ee",
         "icloud.fi",
