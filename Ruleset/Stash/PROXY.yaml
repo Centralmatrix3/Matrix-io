@@ -1,5 +1,5 @@
 # 规则名称: PROXY
-# 规则统计: 27291
+# 规则统计: 27293
 
 payload:
   - '1password.drift.click'
@@ -24453,6 +24453,7 @@ payload:
   - '+.viber.co'
   - '+.viber.com'
   - '+.viber.me'
+  - '+.vibes.ai'
   - '+.victimsofcommunism.org'
   - '+.vid.me'
   - '+.vidble.com'
@@ -26696,6 +26697,7 @@ payload:
   - '+.yb-payment.ru'
   - '+.yccdn.ru'
   - '+.yclients.com'
+  - '+.yclients.ru'
   - '+.ycombinator.com'
   - '+.ydb.tech'
   - '+.ydn.com.tw'
