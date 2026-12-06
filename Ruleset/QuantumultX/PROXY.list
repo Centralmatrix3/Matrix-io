@@ -1,5 +1,5 @@
 # 规则名称: PROXY
-# 规则统计: 27299
+# 规则统计: 27305
 
 HOST,1password.drift.click,PROXY
 HOST,3dns-1.adobe.com,PROXY
@@ -5547,6 +5547,9 @@ HOST-SUFFIX,bybit-global.com,PROXY
 HOST-SUFFIX,bybit.biz,PROXY
 HOST-SUFFIX,bybit.cloud,PROXY
 HOST-SUFFIX,bybit.com,PROXY
+HOST-SUFFIX,bybit.eu,PROXY
+HOST-SUFFIX,bybit.kz,PROXY
+HOST-SUFFIX,bybit.org,PROXY
 HOST-SUFFIX,bybitglobal.com,PROXY
 HOST-SUFFIX,bycbe.com,PROXY
 HOST-SUFFIX,bycsi.com,PROXY
@@ -9564,7 +9567,9 @@ HOST-SUFFIX,fetishshrine.com,PROXY
 HOST-SUFFIX,fetlife.com,PROXY
 HOST-SUFFIX,ff.im,PROXY
 HOST-SUFFIX,ffacebook.com,PROXY
+HOST-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com,PROXY
 HOST-SUFFIX,ffddff.com,PROXY
+HOST-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de,PROXY
 HOST-SUFFIX,fffdm.com,PROXY
 HOST-SUFFIX,fffucked.com,PROXY
 HOST-SUFFIX,fflick.com,PROXY
@@ -25753,6 +25758,7 @@ HOST-SUFFIX,wsjmediakit.com,PROXY
 HOST-SUFFIX,wsjplus.com,PROXY
 HOST-SUFFIX,wsjshop.com,PROXY
 HOST-SUFFIX,wsjwine.com,PROXY
+HOST-SUFFIX,wsot2022.com,PROXY
 HOST-SUFFIX,wtfpass.com,PROXY
 HOST-SUFFIX,wtfpeople.com,PROXY
 HOST-SUFFIX,wtmobile.com,PROXY
