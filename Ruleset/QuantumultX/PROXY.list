@@ -1,5 +1,5 @@
 # 规则名称: PROXY
-# 规则统计: 27305
+# 规则统计: 27304
 
 HOST,1password.drift.click,PROXY
 HOST,3dns-1.adobe.com,PROXY
@@ -336,12 +336,9 @@ HOST,ntdofifreemobile-tgc.cdn.hinet.net,PROXY
 HOST,ntdofifreepc-tgc.cdn.hinet.net,PROXY
 HOST,ntdofifreetv-tgc.cdn.hinet.net,PROXY
 HOST,ntdofifreevcpc-tgc.cdn.hinet.net,PROXY
-HOST,ntp-b.nist.gov,PROXY
-HOST,ntp-c.colorado.edu,PROXY
-HOST,ntp-d.nist.gov,PROXY
-HOST,ntp-wwv.nist.gov,PROXY
 HOST,ntp.time.nl,PROXY
 HOST,ntp.ubuntu.com,PROXY
+HOST,ntp.ufe.cz,PROXY
 HOST,ntp0.ntp-servers.net,PROXY
 HOST,ntp1.ntp-servers.net,PROXY
 HOST,ntp1.time.nl,PROXY
@@ -538,6 +535,7 @@ HOST,static.siege-amazon.com,PROXY
 HOST,statics-marketingsites-eas-ms-com.akamaized.net,PROXY
 HOST,statics-marketingsites-eus-ms-com.akamaized.net,PROXY
 HOST,statics-marketingsites-wcus-ms-com.akamaized.net,PROXY
+HOST,stdtime.gov.hk,PROXY
 HOST,steambroadcast.akamaized.net,PROXY
 HOST,steamcdn-a.akamaihd.net,PROXY
 HOST,steamcloudsweden.blob.core.windows.net,PROXY
@@ -580,11 +578,16 @@ HOST,time-e-wwv.nist.gov,PROXY
 HOST,time.apple.com,PROXY
 HOST,time.asia.apple.com,PROXY
 HOST,time.aws.com,PROXY
+HOST,time.chu.nrc.ca,PROXY
 HOST,time.cloudflare.com,PROXY
 HOST,time.euro.apple.com,PROXY
 HOST,time.facebook.com,PROXY
 HOST,time.google.com,PROXY
+HOST,time.hko.hk,PROXY
 HOST,time.nist.gov,PROXY
+HOST,time.nrc.ca,PROXY
+HOST,time.smg.gov.mo,PROXY
+HOST,time.ufe.cz,PROXY
 HOST,time.windows.com,PROXY
 HOST,time1.facebook.com,PROXY
 HOST,time1.google.com,PROXY
@@ -629,11 +632,7 @@ HOST,ubistatic7-a.akamaihd.net,PROXY
 HOST,ubistatic8-a.akamaihd.net,PROXY
 HOST,ubistatic9-a.akamaihd.net,PROXY
 HOST,ulrichsweb.serialssolutions.com,PROXY
-HOST,ut1-time.colorado.edu,PROXY
 HOST,ut1-wwv.nist.gov,PROXY
-HOST,utcnist.colorado.edu,PROXY
-HOST,utcnist2.colorado.edu,PROXY
-HOST,utcnist3.colorado.edu,PROXY
 HOST,uts-api.itunes.apple.com,PROXY
 HOST,ve-dash-uk-live.akamaized.net,PROXY
 HOST,ve-uhd-push-uk-live.akamaized.net,PROXY
@@ -17842,7 +17841,6 @@ HOST-SUFFIX,ntp.se,PROXY
 HOST-SUFFIX,ntp.t.ring.gr.jp,PROXY
 HOST-SUFFIX,ntp.tohoku.ac.jp,PROXY
 HOST-SUFFIX,ntp.tut.ac.jp,PROXY
-HOST-SUFFIX,ntp.ufe.cz,PROXY
 HOST-SUFFIX,ntp0.ring.gr.jp,PROXY
 HOST-SUFFIX,ntp1.jst.mfeed.ad.jp,PROXY
 HOST-SUFFIX,ntp1.plala.or.jp,PROXY
@@ -20058,6 +20056,8 @@ HOST-SUFFIX,qwant.com,PROXY
 HOST-SUFFIX,qwant.de,PROXY
 HOST-SUFFIX,qwant.fr,PROXY
 HOST-SUFFIX,qwant.it,PROXY
+HOST-SUFFIX,qwen.ai,PROXY
+HOST-SUFFIX,qwenlm.ai,PROXY
 HOST-SUFFIX,qysg.cc,PROXY
 HOST-SUFFIX,qysg7.buzz,PROXY
 HOST-SUFFIX,qysg8.buzz,PROXY
@@ -23271,7 +23271,6 @@ HOST-SUFFIX,timdir.com,PROXY
 HOST-SUFFIX,time-messenger.ru,PROXY
 HOST-SUFFIX,time.com,PROXY
 HOST-SUFFIX,time.gov,PROXY
-HOST-SUFFIX,time.nrc.ca,PROXY
 HOST-SUFFIX,timefxapp.com,PROXY
 HOST-SUFFIX,timelinestoryteller.com,PROXY
 HOST-SUFFIX,timerbank.ru,PROXY
