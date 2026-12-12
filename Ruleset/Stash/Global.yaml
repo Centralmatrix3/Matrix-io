@@ -1,5 +1,5 @@
 # 规则名称: Global
-# 规则统计: 7604
+# 规则统计: 7606
 
 payload:
   - DOMAIN,ai.google.dev
@@ -978,6 +978,7 @@ payload:
   - DOMAIN-SUFFIX,busu.org
   - DOMAIN-SUFFIX,busytrade.com
   - DOMAIN-SUFFIX,buugaa.com
+  - DOMAIN-SUFFIX,buygpt.pro
   - DOMAIN-SUFFIX,buzzhand.com
   - DOMAIN-SUFFIX,buzzhand.net
   - DOMAIN-SUFFIX,buzzorange.com
@@ -1381,6 +1382,7 @@ payload:
   - DOMAIN-SUFFIX,codeskulptor.org
   - DOMAIN-SUFFIX,cofacts.tw
   - DOMAIN-SUFFIX,coffeemanga.to
+  - DOMAIN-SUFFIX,cohere.com
   - DOMAIN-SUFFIX,coin2co.in
   - DOMAIN-SUFFIX,coinbase.com
   - DOMAIN-SUFFIX,coinbene.com
