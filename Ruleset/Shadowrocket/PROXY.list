@@ -1,5 +1,5 @@
 # 规则名称: PROXY
-# 规则统计: 27305
+# 规则统计: 27312
 
 DOMAIN,1password.drift.click
 DOMAIN,3dns-1.adobe.com
@@ -28,7 +28,11 @@ DOMAIN,adobeereg.com
 DOMAIN,afa7f374f51cc8991.awsglobalaccelerator.com
 DOMAIN,agb9r0ad.qllfkl.com
 DOMAIN,ai.google.dev
+DOMAIN,aicode.clients.google.com
+DOMAIN,aicode.clients6.google.com
+DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN,alkalimakersuite-pa.clients.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,alt1-mtalk.google.com
 DOMAIN,alt2-mtalk.google.com
@@ -44,6 +48,7 @@ DOMAIN,angle.com.tw
 DOMAIN,anime-rule34-world.b-cdn.net
 DOMAIN,antigravity-pa.googleapis.com
 DOMAIN,antigravity.googleapis.com
+DOMAIN,antigravity.static.usercontent.goog
 DOMAIN,aod-pod-uk-live.akamaized.net
 DOMAIN,api-p.videomarket.jp
 DOMAIN,api.viu.now.com
@@ -656,6 +661,7 @@ DOMAIN,vscode.blob.core.windows.net
 DOMAIN,vscode.search.windows.net
 DOMAIN,vsmarketplacebadge.apphb.com
 DOMAIN,wb-agora-hydra-file-storage-k1.s3.amazonaws.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN,weblive-hamivideo.cdn.hinet.net
 DOMAIN,weblivea-hamivideo.cdn.hinet.net
@@ -20058,6 +20064,7 @@ DOMAIN-SUFFIX,qwant.de
 DOMAIN-SUFFIX,qwant.fr
 DOMAIN-SUFFIX,qwant.it
 DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qysg.cc
 DOMAIN-SUFFIX,qysg7.buzz

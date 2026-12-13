@@ -1,5 +1,5 @@
 # 规则名称: PROXY
-# 规则统计: 27305
+# 规则统计: 27312
 
 HOST,1password.drift.click,PROXY
 HOST,3dns-1.adobe.com,PROXY
@@ -28,7 +28,11 @@ HOST,adobeereg.com,PROXY
 HOST,afa7f374f51cc8991.awsglobalaccelerator.com,PROXY
 HOST,agb9r0ad.qllfkl.com,PROXY
 HOST,ai.google.dev,PROXY
+HOST,aicode.clients.google.com,PROXY
+HOST,aicode.clients6.google.com,PROXY
+HOST,alkalicore-pa.clients.google.com,PROXY
 HOST,alkalicore-pa.clients6.google.com,PROXY
+HOST,alkalimakersuite-pa.clients.google.com,PROXY
 HOST,alkalimakersuite-pa.clients6.google.com,PROXY
 HOST,alt1-mtalk.google.com,PROXY
 HOST,alt2-mtalk.google.com,PROXY
@@ -44,6 +48,7 @@ HOST,angle.com.tw,PROXY
 HOST,anime-rule34-world.b-cdn.net,PROXY
 HOST,antigravity-pa.googleapis.com,PROXY
 HOST,antigravity.googleapis.com,PROXY
+HOST,antigravity.static.usercontent.goog,PROXY
 HOST,aod-pod-uk-live.akamaized.net,PROXY
 HOST,api-p.videomarket.jp,PROXY
 HOST,api.viu.now.com,PROXY
@@ -656,6 +661,7 @@ HOST,vscode.blob.core.windows.net,PROXY
 HOST,vscode.search.windows.net,PROXY
 HOST,vsmarketplacebadge.apphb.com,PROXY
 HOST,wb-agora-hydra-file-storage-k1.s3.amazonaws.com,PROXY
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,PROXY
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,PROXY
 HOST,weblive-hamivideo.cdn.hinet.net,PROXY
 HOST,weblivea-hamivideo.cdn.hinet.net,PROXY
@@ -20058,6 +20064,7 @@ HOST-SUFFIX,qwant.de,PROXY
 HOST-SUFFIX,qwant.fr,PROXY
 HOST-SUFFIX,qwant.it,PROXY
 HOST-SUFFIX,qwen.ai,PROXY
+HOST-SUFFIX,qwen.com,PROXY
 HOST-SUFFIX,qwenlm.ai,PROXY
 HOST-SUFFIX,qysg.cc,PROXY
 HOST-SUFFIX,qysg7.buzz,PROXY
