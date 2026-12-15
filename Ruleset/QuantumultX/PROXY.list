@@ -1,5 +1,5 @@
 # 规则名称: PROXY
-# 规则统计: 27312
+# 规则统计: 27315
 
 HOST,1password.drift.click,PROXY
 HOST,3dns-1.adobe.com,PROXY
@@ -2097,6 +2097,7 @@ HOST-SUFFIX,alexa.com,PROXY
 HOST-SUFFIX,alexanderstreet.com,PROXY
 HOST-SUFFIX,alfa.me,PROXY
 HOST-SUFFIX,alfabank.ru,PROXY
+HOST-SUFFIX,alfabank.sale,PROXY
 HOST-SUFFIX,alfabank.st,PROXY
 HOST-SUFFIX,alfadirect.ru,PROXY
 HOST-SUFFIX,alfera.com.hk,PROXY
@@ -22651,6 +22652,7 @@ HOST-SUFFIX,t-msedge.net,PROXY
 HOST-SUFFIX,t-ofp.ru,PROXY
 HOST-SUFFIX,t-pulse.ru,PROXY
 HOST-SUFFIX,t-splines.com,PROXY
+HOST-SUFFIX,t-static-wv.ru,PROXY
 HOST-SUFFIX,t-static.ru,PROXY
 HOST-SUFFIX,t-stekovka.ru,PROXY
 HOST-SUFFIX,t-tech.dev,PROXY
@@ -22762,6 +22764,7 @@ HOST-SUFFIX,taylorandfrancis.com,PROXY
 HOST-SUFFIX,taylorfrancis.com,PROXY
 HOST-SUFFIX,tb-esim.ru,PROXY
 HOST-SUFFIX,tb.pro,PROXY
+HOST-SUFFIX,tb.ru,PROXY
 HOST-SUFFIX,tbank-online.com,PROXY
 HOST-SUFFIX,tbank.ru,PROXY
 HOST-SUFFIX,tbcollege.org,PROXY

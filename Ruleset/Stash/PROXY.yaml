@@ -1,5 +1,5 @@
 # 规则名称: PROXY
-# 规则统计: 27312
+# 规则统计: 27315
 
 payload:
   - '1password.drift.click'
@@ -2098,6 +2098,7 @@ payload:
   - '+.alexanderstreet.com'
   - '+.alfa.me'
   - '+.alfabank.ru'
+  - '+.alfabank.sale'
   - '+.alfabank.st'
   - '+.alfadirect.ru'
   - '+.alfera.com.hk'
@@ -22652,6 +22653,7 @@ payload:
   - '+.t-ofp.ru'
   - '+.t-pulse.ru'
   - '+.t-splines.com'
+  - '+.t-static-wv.ru'
   - '+.t-static.ru'
   - '+.t-stekovka.ru'
   - '+.t-tech.dev'
@@ -22763,6 +22765,7 @@ payload:
   - '+.taylorfrancis.com'
   - '+.tb-esim.ru'
   - '+.tb.pro'
+  - '+.tb.ru'
   - '+.tbank-online.com'
   - '+.tbank.ru'
   - '+.tbcollege.org'
