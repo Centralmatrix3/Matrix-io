@@ -1,5 +1,5 @@
 # 规则名称: PROXY
-# 规则统计: 26902
+# 规则统计: 26907
 
 domain_set:
   - 1l-hit.mail.ru
@@ -3905,6 +3905,7 @@ domain_suffix_set:
   - binance.vision
   - binanceapi.com
   - binancecnt.com
+  - binancefuture.com
   - binanceru.net
   - binancezh.be
   - binancezh.biz
@@ -6865,6 +6866,7 @@ domain_suffix_set:
   - delltechnologies.com
   - delltechnologiescapital.com
   - delltechnologiesworld.com
+  - delta-dubbing.online
   - deltacredit.ru
   - deluxe.com.hk
   - delvenetworks.com
@@ -19876,6 +19878,7 @@ domain_suffix_set:
   - redditspace.com
   - redditstatic.com
   - redditstatus.com
+  - reddituploads.com
   - redfaptube.com
   - redgifs.com
   - redhat.com
@@ -23920,6 +23923,7 @@ domain_suffix_set:
   - veporn.com
   - vepornhd.club
   - veporno.net
+  - vercel-analytics.com
   - vercel-dns.com
   - vercel-insights.com
   - vercel-status.com
@@ -23929,6 +23933,7 @@ domain_suffix_set:
   - vercel.com
   - vercel.dev
   - vercel.events
+  - vercel.link
   - vercel.live
   - vercel.pub
   - vercel.sh

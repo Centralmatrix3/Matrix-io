@@ -1,5 +1,5 @@
 # 规则名称: PROXY
-# 规则统计: 26902
+# 规则统计: 26907
 
 HOST,1l-hit.mail.ru,PROXY
 HOST,1l-hit.vkplay.ru,PROXY
@@ -3903,6 +3903,7 @@ HOST-SUFFIX,binance.us,PROXY
 HOST-SUFFIX,binance.vision,PROXY
 HOST-SUFFIX,binanceapi.com,PROXY
 HOST-SUFFIX,binancecnt.com,PROXY
+HOST-SUFFIX,binancefuture.com,PROXY
 HOST-SUFFIX,binanceru.net,PROXY
 HOST-SUFFIX,binancezh.be,PROXY
 HOST-SUFFIX,binancezh.biz,PROXY
@@ -6863,6 +6864,7 @@ HOST-SUFFIX,delltechcenter.com,PROXY
 HOST-SUFFIX,delltechnologies.com,PROXY
 HOST-SUFFIX,delltechnologiescapital.com,PROXY
 HOST-SUFFIX,delltechnologiesworld.com,PROXY
+HOST-SUFFIX,delta-dubbing.online,PROXY
 HOST-SUFFIX,deltacredit.ru,PROXY
 HOST-SUFFIX,deluxe.com.hk,PROXY
 HOST-SUFFIX,delvenetworks.com,PROXY
@@ -19874,6 +19876,7 @@ HOST-SUFFIX,redditmedia.com,PROXY
 HOST-SUFFIX,redditspace.com,PROXY
 HOST-SUFFIX,redditstatic.com,PROXY
 HOST-SUFFIX,redditstatus.com,PROXY
+HOST-SUFFIX,reddituploads.com,PROXY
 HOST-SUFFIX,redfaptube.com,PROXY
 HOST-SUFFIX,redgifs.com,PROXY
 HOST-SUFFIX,redhat.com,PROXY
@@ -23918,6 +23921,7 @@ HOST-SUFFIX,ventureswell.com,PROXY
 HOST-SUFFIX,veporn.com,PROXY
 HOST-SUFFIX,vepornhd.club,PROXY
 HOST-SUFFIX,veporno.net,PROXY
+HOST-SUFFIX,vercel-analytics.com,PROXY
 HOST-SUFFIX,vercel-dns.com,PROXY
 HOST-SUFFIX,vercel-insights.com,PROXY
 HOST-SUFFIX,vercel-status.com,PROXY
@@ -23927,6 +23931,7 @@ HOST-SUFFIX,vercel.blog,PROXY
 HOST-SUFFIX,vercel.com,PROXY
 HOST-SUFFIX,vercel.dev,PROXY
 HOST-SUFFIX,vercel.events,PROXY
+HOST-SUFFIX,vercel.link,PROXY
 HOST-SUFFIX,vercel.live,PROXY
 HOST-SUFFIX,vercel.pub,PROXY
 HOST-SUFFIX,vercel.sh,PROXY
