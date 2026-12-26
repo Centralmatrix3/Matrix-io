@@ -1,5 +1,5 @@
 # 规则名称: Global
-# 规则统计: 7610
+# 规则统计: 7611
 
 payload:
   - DOMAIN,ai.google.dev
@@ -6961,6 +6961,7 @@ payload:
   - DOMAIN-SUFFIX,weiming.info
   - DOMAIN-SUFFIX,weiquanwang.org
   - DOMAIN-SUFFIX,weisuo.ws
+  - DOMAIN-SUFFIX,welib.gl
   - DOMAIN-SUFFIX,welovecock.com
   - DOMAIN-SUFFIX,welt.de
   - DOMAIN-SUFFIX,wemigrate.org
