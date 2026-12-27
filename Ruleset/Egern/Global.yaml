@@ -1,5 +1,5 @@
 # 规则名称: Global
-# 规则统计: 7611
+# 规则统计: 7650
 
 no_resolve: true
 domain_set:
@@ -374,6 +374,7 @@ domain_suffix_set:
   - annas-archive.gl
   - annas-archive.pk
   - annatam.com
+  - anntw.com
   - anobii.com
   - anonfiles.com
   - anontext.com
@@ -501,6 +502,7 @@ domain_suffix_set:
   - asiaone.com
   - asiasociety.org
   - asiatgp.com
+  - asiatimes.com
   - asiatoday.us
   - ask.com
   - askstudent.com
@@ -969,11 +971,13 @@ domain_suffix_set:
   - bullogger.com
   - bumingbai.net
   - bunbunhk.com
+  - bunshun.jp
   - busayari.com
   - business-humanrights.org
   - business.page
   - business.site
   - businessinsider.com
+  - businessinsider.jp
   - businesstoday.com.tw
   - businessweek.com
   - businessweekly.com.tw
@@ -1111,6 +1115,7 @@ domain_suffix_set:
   - cdn1.lp.saboom.com
   - cdnews.com.tw
   - cdninstagram.com
+  - cdns.com.tw
   - cdp1989.org
   - cdp1998.org
   - cdp2006.org
@@ -1173,6 +1178,8 @@ domain_suffix_set:
   - chenshan20042005.wordpress.com
   - cherrysave.com
   - chhongbi.org
+  - chiangraitimes.com
+  - chibanippo.co.jp
   - chicagoncmtv.com
   - chii.in
   - china-mmm.jp.net
@@ -1274,6 +1281,7 @@ domain_suffix_set:
   - chuang-yen.org
   - chubold.com
   - chubun.com
+  - chugoku-np.co.jp
   - chuizi.net
   - churchinhongkong.org
   - chushigangdrug.ch
@@ -1367,6 +1375,7 @@ domain_suffix_set:
   - cnbbnews.wordpress.com
   - cnbeta.com.tw
   - cnd.org
+  - cnews.com.tw
   - cnex.org.cn
   - cnineu.com
   - cnn.com
@@ -1636,6 +1645,7 @@ domain_suffix_set:
   - dharamsalanet.com
   - dharmakara.net
   - dhcp.biz
+  - diamond.jp
   - diaoyuislands.org
   - difangwenge.org
   - dify.ai
@@ -2552,6 +2562,7 @@ domain_suffix_set:
   - globaljihad.net
   - globalmediaoutreach.com
   - globalmuseumoncommunism.org
+  - globalnewstv.com.tw
   - globalrescue.net
   - globaltm.org
   - globalvoices.org
@@ -2959,6 +2970,7 @@ domain_suffix_set:
   - guishan.org
   - gumroad.com
   - gun-world.net
+  - gunosy.com
   - gunsamerica.com
   - gunsandammo.com
   - guo.media
@@ -3171,6 +3183,7 @@ domain_suffix_set:
   - hnntube.com
   - hockeyapp.net
   - hojemacau.com.mo
+  - hokkaido-np.co.jp
   - hola.com
   - hola.org
   - hole.thu.monster
@@ -3299,6 +3312,7 @@ domain_suffix_set:
   - hyread.com.tw
   - hysteria.network
   - i-cable.com
+  - i-meihua.com
   - i-part.com.tw
   - i-scmp.com
   - i.111666.best
@@ -3541,6 +3555,7 @@ domain_suffix_set:
   - izihost.org
   - izles.net
   - izlesem.org
+  - j-cast.com
   - j.mp
   - jable.tv
   - jackjia.com
@@ -3577,6 +3592,7 @@ domain_suffix_set:
   - javtag.com
   - javzoo.com
   - javzz.com
+  - jbpress.ismedia.jp
   - jbtalks.cc
   - jbtalks.com
   - jbtalks.my
@@ -3682,6 +3698,7 @@ domain_suffix_set:
   - kakaocdn.net
   - kalachakralugano.org
   - kanald.com.tr
+  - kanaloco.jp
   - kankan.today
   - kannewyork.com
   - kanshifang.com
@@ -3741,6 +3758,7 @@ domain_suffix_set:
   - kmuh.org.tw
   - knowledgerush.com
   - knowyourmeme.com
+  - kobe-np.co.jp
   - kobo.com
   - kobobooks.com
   - kodingen.com
@@ -3774,6 +3792,7 @@ domain_suffix_set:
   - kxsw.life
   - kyofun.com
   - kyohk.net
+  - kyoto-np.co.jp
   - kyoyue.com
   - kyzyhello.com
   - kzaobao.com
@@ -4008,6 +4027,7 @@ domain_suffix_set:
   - mailchimp.com
   - maildns.xyz
   - main-ecnpaper-economist.content.pugpig.com
+  - mainichi.jp
   - maiplus.com
   - maizhong.org
   - makemymood.com
@@ -4476,8 +4496,10 @@ domain_suffix_set:
   - newnews.ca
   - newrelic.com
   - news.ebc.net.tw
+  - news.livedoor.com
   - news.mt.co.kr
   - news.nationalgeographic.com
+  - news.ntv.co.jp
   - news.omy.sg
   - news.seehua.com
   - news.sina.com.tw
@@ -4493,9 +4515,11 @@ domain_suffix_set:
   - newscn.org
   - newsdetox.ca
   - newsdh.com
+  - newsdig.tbs.co.jp
   - newshub.co.nz
   - newsmax.com
   - newspeak.cc
+  - newspicks.com
   - newstamago.com
   - newstapa.org
   - newstarnet.com
@@ -4536,6 +4560,7 @@ domain_suffix_set:
   - nic.gov
   - nicoseiga.jp
   - nicovideo.jp
+  - nifty.com
   - nighost.org
   - nightlife141.com
   - nightswatch.top
@@ -4551,6 +4576,7 @@ domain_suffix_set:
   - nintendium.com
   - ninth.biz
   - nirsoft.net
+  - nishinippon.co.jp
   - nitter.cc
   - nitter.net
   - niu.moe
@@ -4696,6 +4722,7 @@ domain_suffix_set:
   - okayfreedom.com
   - okcoin.com
   - okex.com
+  - okinawatimes.co.jp
   - okk.tw
   - oklink.com
   - okpool.me
@@ -4970,6 +4997,7 @@ domain_suffix_set:
   - pinterest.ph
   - pinterest.pt
   - pinterest.se
+  - pinview.com.tw
   - pioneer-worker.forums-free.com
   - pipii.tv
   - piposay.com
@@ -5083,6 +5111,7 @@ domain_suffix_set:
   - presentation.new
   - presentationzen.com
   - president.ir
+  - president.jp
   - presidentlee.tw
   - prestige-av.com
   - primevideo.com
@@ -5667,6 +5696,7 @@ domain_suffix_set:
   - slides.new
   - slideshare.net
   - slinkset.com
+  - slownews.com
   - slutload.com
   - slutmoonbeam.com
   - slyip.com
@@ -5676,6 +5706,7 @@ domain_suffix_set:
   - smartdnsproxy.com
   - smarthide.com
   - smartmailcloud.com
+  - smartnews.com
   - smchbooks.com
   - smh.com.au
   - smhric.org
@@ -5980,6 +6011,7 @@ domain_suffix_set:
   - taiwanncf.org.tw
   - taiwannews.com.tw
   - taiwanonline.cc
+  - taiwantimes.com.tw
   - taiwantoday.tw
   - taiwantp.net
   - taiwantt.org.tw
@@ -6005,6 +6037,7 @@ domain_suffix_set:
   - taptap.tw
   - tardigrade.io
   - target.com
+  - taronews.tw
   - tarr.uspto.gov
   - tascn.com.au
   - taup.net
@@ -6081,6 +6114,9 @@ domain_suffix_set:
   - tgfcer.com
   - tgstat.com
   - thaicn.com
+  - thaiexaminer.com
+  - thaipbsworld.com
+  - thaipublica.org
   - the-sun.com
   - theatlantic.com
   - theatrum-belli.com
@@ -6308,6 +6344,7 @@ domain_suffix_set:
   - tokenplus.app
   - tokyo-247.com
   - tokyo-hot.com
+  - tokyo-np.co.jp
   - tokyo-porn-tube.com
   - tokyocn.com
   - tomp3.cc
@@ -6565,6 +6602,7 @@ domain_suffix_set:
   - twurl.nl
   - twyac.org
   - tx.me
+  - txbiz.tv-tokyo.co.jp
   - txxx.com
   - tybio.com.tw
   - tycool.com
@@ -7172,6 +7210,7 @@ domain_suffix_set:
   - www1.biz
   - www2.ohchr.org
   - www2.rocketbbs.com
+  - www3.nhk.or.jp
   - wxw.cat
   - wxw.moe
   - wzyboy.im
