@@ -1,5 +1,5 @@
 # 规则名称: DIRECT
-# 规则统计: 108549
+# 规则统计: 108564
 
 HOST,account-cn.alibabacloud.com,DIRECT
 HOST,ads3-normal-hl.zijieapi.com,DIRECT
@@ -10647,6 +10647,10 @@ HOST-SUFFIX,allptt.com,DIRECT
 HOST-SUFFIX,allrace.com,DIRECT
 HOST-SUFFIX,allred.vip,DIRECT
 HOST-SUFFIX,allsafeip.com,DIRECT
+HOST-SUFFIX,allsaints.group,DIRECT
+HOST-SUFFIX,allsaints.site,DIRECT
+HOST-SUFFIX,allsaints.tv,DIRECT
+HOST-SUFFIX,allsaintsm.com,DIRECT
 HOST-SUFFIX,allsaintsmusic.com,DIRECT
 HOST-SUFFIX,allschool.com,DIRECT
 HOST-SUFFIX,allschoolcdn.com,DIRECT
@@ -11896,6 +11900,9 @@ HOST-SUFFIX,aso100.com,DIRECT
 HOST-SUFFIX,aso114.com,DIRECT
 HOST-SUFFIX,aso120.com,DIRECT
 HOST-SUFFIX,asoasm.com,DIRECT
+HOST-SUFFIX,asofme.com,DIRECT
+HOST-SUFFIX,asofone.com,DIRECT
+HOST-SUFFIX,asofone.xyz,DIRECT
 HOST-SUFFIX,asosde.com,DIRECT
 HOST-SUFFIX,asosoaiid.com,DIRECT
 HOST-SUFFIX,asp168.com,DIRECT
@@ -12775,6 +12782,7 @@ HOST-SUFFIX,baiduwebgame.com,DIRECT
 HOST-SUFFIX,baiduxiaodai.com,DIRECT
 HOST-SUFFIX,baiduxiaoshuo.com,DIRECT
 HOST-SUFFIX,baiduyangguang.org,DIRECT
+HOST-SUFFIX,baiduyijian.com,DIRECT
 HOST-SUFFIX,baiduyun.com,DIRECT
 HOST-SUFFIX,baiduyun.wiki,DIRECT
 HOST-SUFFIX,baiduyuncdn.com,DIRECT
@@ -18151,6 +18159,7 @@ HOST-SUFFIX,cddq120.com,DIRECT
 HOST-SUFFIX,cddscj.com,DIRECT
 HOST-SUFFIX,cddsgk.com,DIRECT
 HOST-SUFFIX,cddwlkj.com,DIRECT
+HOST-SUFFIX,cddyjy.com,DIRECT
 HOST-SUFFIX,cdeaa.com,DIRECT
 HOST-SUFFIX,cdedu.com,DIRECT
 HOST-SUFFIX,cdeledu.com,DIRECT
@@ -18885,6 +18894,7 @@ HOST-SUFFIX,cgreentown.com,DIRECT
 HOST-SUFFIX,cgris.net,DIRECT
 HOST-SUFFIX,cgrpark.com,DIRECT
 HOST-SUFFIX,cgrzzl.com,DIRECT
+HOST-SUFFIX,cgsan.com,DIRECT
 HOST-SUFFIX,cgsec.com,DIRECT
 HOST-SUFFIX,cgsfusion.com,DIRECT
 HOST-SUFFIX,cgsoft.net,DIRECT
@@ -25321,6 +25331,7 @@ HOST-SUFFIX,cyrx.com,DIRECT
 HOST-SUFFIX,cys.world,DIRECT
 HOST-SUFFIX,cysq.com,DIRECT
 HOST-SUFFIX,cystool.com,DIRECT
+HOST-SUFFIX,cysuo.com,DIRECT
 HOST-SUFFIX,cyswkj.com,DIRECT
 HOST-SUFFIX,cyswxa.com,DIRECT
 HOST-SUFFIX,cysy-cn.com,DIRECT
@@ -28495,6 +28506,7 @@ HOST-SUFFIX,doubaninfo.com,DIRECT
 HOST-SUFFIX,doubanio.com,DIRECT
 HOST-SUFFIX,doubao-dev.com,DIRECT
 HOST-SUFFIX,doubao.com,DIRECT
+HOST-SUFFIX,doubao.link,DIRECT
 HOST-SUFFIX,doubaoapps.com,DIRECT
 HOST-SUFFIX,doubaocdn.com,DIRECT
 HOST-SUFFIX,doubaozhidao.com,DIRECT
@@ -55294,6 +55306,7 @@ HOST-SUFFIX,kdcloud.com,DIRECT
 HOST-SUFFIX,kdclub.net,DIRECT
 HOST-SUFFIX,kdcnu.com,DIRECT
 HOST-SUFFIX,kdf.ink,DIRECT
+HOST-SUFFIX,kdgalaxy.com,DIRECT
 HOST-SUFFIX,kdgcsoft.com,DIRECT
 HOST-SUFFIX,kdhaf.com,DIRECT
 HOST-SUFFIX,kdhj-edu.net,DIRECT
@@ -71854,6 +71867,7 @@ HOST-SUFFIX,qianwa.com,DIRECT
 HOST-SUFFIX,qianwanku.com,DIRECT
 HOST-SUFFIX,qianwen.com,DIRECT
 HOST-SUFFIX,qianwenai.com,DIRECT
+HOST-SUFFIX,qianwenaiapi.com,DIRECT
 HOST-SUFFIX,qianxiangbank.com,DIRECT
 HOST-SUFFIX,qianxibj.net,DIRECT
 HOST-SUFFIX,qianximiye.com,DIRECT
@@ -85267,6 +85281,7 @@ HOST-SUFFIX,tencentcloudga030.net,DIRECT
 HOST-SUFFIX,tencentcloudipv6.com,DIRECT
 HOST-SUFFIX,tencentcloudlab.com,DIRECT
 HOST-SUFFIX,tencentcloudlive.com,DIRECT
+HOST-SUFFIX,tencentcloudmaas.com,DIRECT
 HOST-SUFFIX,tencentcloudmarket.com,DIRECT
 HOST-SUFFIX,tencentcloudmq.com,DIRECT
 HOST-SUFFIX,tencentcloudns.com,DIRECT
