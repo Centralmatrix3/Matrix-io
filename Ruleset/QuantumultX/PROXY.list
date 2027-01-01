@@ -1,5 +1,5 @@
 # 规则名称: PROXY
-# 规则统计: 27068
+# 规则统计: 27069
 
 HOST,1l-hit.mail.ru,PROXY
 HOST,1l-hit.vkplay.ru,PROXY
@@ -23337,6 +23337,7 @@ HOST-SUFFIX,tsumino.com,PROXY
 HOST-SUFFIX,tsundora.com,PROXY
 HOST-SUFFIX,tsuradou.noonvob.com,PROXY
 HOST-SUFFIX,tsyum.com,PROXY
+HOST-SUFFIX,tt.ru,PROXY
 HOST-SUFFIX,tt1069.com,PROXY
 HOST-SUFFIX,ttcdn-us.com,PROXY
 HOST-SUFFIX,ttl.com.tw,PROXY
